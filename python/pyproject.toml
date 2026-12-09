@@ -13,8 +13,8 @@ requires-python = ">=3.13"
 # The binary comes along where a streamform wheel exists; elsewhere,
 # install streamform yourself and put it on PATH or in STREAMFORM_BIN.
 dependencies = [
-  "streamform>=0.9; sys_platform == 'darwin' and (platform_machine == 'arm64' or platform_machine == 'x86_64')",
-  "streamform>=0.9; sys_platform == 'linux' and platform_machine == 'x86_64'",
+  "streamform>=0.10; sys_platform == 'darwin' and (platform_machine == 'arm64' or platform_machine == 'x86_64')",
+  "streamform>=0.10; sys_platform == 'linux' and platform_machine == 'x86_64'",
 ]
 classifiers = [
   "Framework :: Pytest",
