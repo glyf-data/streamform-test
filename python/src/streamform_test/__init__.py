@@ -15,7 +15,7 @@ from .run import Change, Run
 from .sql import StreamSQL
 
 __all__ = ["Change", "Fixture", "Project", "Run", "StreamSQL", "StreamformError", "Watermark", "events"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 
 class Project:

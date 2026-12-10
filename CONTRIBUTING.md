@@ -28,6 +28,6 @@ Set the same version in `python/pyproject.toml`, `python/src/streamform_test/__i
 The `streamform` package is published by Streamform's own release, so a new engine needs no release here.
 
 ```bash
-git tag v0.1.0 && git push origin v0.1.0
+git tag v0.1.1 && git push origin v0.1.1
 (cd rust && cargo publish)              # the crate is published by hand
 ```

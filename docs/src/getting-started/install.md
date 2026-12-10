@@ -25,7 +25,7 @@ It needs `streamform` 0.9 or newer. An older one gets an error naming the versio
 ```toml
 # Cargo.toml
 [dev-dependencies]
-streamform-test = { git = "https://github.com/glyf-data/streamform-test", tag = "v0.1.0" }
+streamform-test = { git = "https://github.com/glyf-data/streamform-test", tag = "v0.1.1" }
 serde_json = "1"
 ```
 
