@@ -155,7 +155,7 @@ The same library is available for Rust. It isn't on crates.io yet, so add it fro
 
 ```toml
 [dev-dependencies]
-streamform-test = { git = "https://github.com/glyf-data/streamform-test", tag = "v0.1.0" }
+streamform-test = { git = "https://github.com/glyf-data/streamform-test", tag = "v0.1.1" }
 serde_json = "1"
 ```
 

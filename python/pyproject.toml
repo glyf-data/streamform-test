@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "streamform-test"
-version = "0.1.0"
+version = "0.1.1"
 description = "Write streaming tests in Python; run them in the free streamform binary."
 readme = "README.md"
 license = "Apache-2.0"
